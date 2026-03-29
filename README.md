@@ -1,8 +1,9 @@
 embedded-counter
 ================
+## Arduino Nano Counter
+This project abstracts away 7 segment screen, and makes interaction to 7 Segment Screens easier.
 
-Rust project for the _Arduino Uno_.
-
+Config is located in main
 ## Build Instructions
 1. Install prerequisites as described in the [`avr-hal` README] (`avr-gcc`, `avr-libc`, `avrdude`, [`ravedude`]).
 
