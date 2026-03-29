@@ -378,6 +378,7 @@ fn main() -> ! {
 
     let mut segment_screen = SegmentScreen::new(segments_config, segments_actor, 0);
     let mut cur_state = 0;
+    
     loop {
         segment_screen.set_state(cur_state % 10);
         segment_screen.display_state();
